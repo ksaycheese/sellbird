@@ -1094,6 +1094,9 @@ class OpenStreetMap(DiscoveryProvider):
         "plumb": ['craft=plumber'],
         "hvac": ['craft=hvac'],
         "electric": ['craft=electrician'],
+        # local patch (Kidus): German hair/barber trade
+        "barber": ['shop=hairdresser'],
+        "friseur": ['shop=hairdresser'],
         "dentist": ['amenity=dentist'],
         "lawyer": ['office=lawyer'],
         "attorney": ['office=lawyer'],
